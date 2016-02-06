@@ -37,23 +37,23 @@ IC-sockets, don't mount ICs yet
 * MCP3208-CI/P - DIL16
 * TLC272ACP - DIL8
 
-Die Elkos (Polarität beachten, + ist auf der Platine gekennzeichnet, auf dem Elko meist -)
+Electrolytic capacitors (check polarity, + is indicated on the PCB, often on the capacitor aswell or -)
 * C14 - 10µF
 * C16 - 10µF
 * C1 - 4,7µF
 
-Die Tantal Elkos (Polarität beachten, + ist auf der Platine gekennzeichnet, auf dem Kondensator meist ein kleines +)
+Tantal capacitors (check polarity, + is indicated on the PCB, often on the capacitor a small +sign)
 * C11 - 0,1µF
 * C12 - 0,33µF
 
-Der Summer (muss von oben verlötet werden)
-* Summer
+Beeper (to be soldered from the top)
+* Beeper SMD
 
-Die Transistoren
-* BC337-25 (flache Seite nach links)
-* BD131-16 (Kühlfläche nach unten)
+Transistors
+* BC337-25 (flat side to the left)
+* BD131-16 (coolingsurface downward)
 
-Die Folienkondensatoren
+MKS capacitors
 * C3 - 100nF
 * C4 - 100nF
 * C5 - 100nF
@@ -63,31 +63,32 @@ Die Folienkondensatoren
 * C9 - 100nF
 * C10 - 100nF
 
-Die Steckverbinder
-* Raspberry (20x2polig)
-* Lüfter (2polig) Nase nach unten
-* +5V In (2polig) Nase nach unten
-* Servo (3polig) Nase nach links
-* Kanal 1 (2polig) Nase nach oben
-* Kanal 2 (2polig) Nase nach oben
-* Kanal 3 (2polig) Nase nach oben
-* Kanal 4 (2polig) Nase nach oben
-* Kanal 5 (2polig) Nase nach oben
-* Kanal 6 (2polig) Nase nach oben
-* Kanal 7 (2polig) Nase nach oben
-* Kanal 8 (2polig) Nase nach oben
-* Erweiterung (4polig, vom 20poligen Verbinder abzubrechen)
+Connectors
+* Raspberry (20x2)
+* Fan (2pin) "nose" down
+* +5V In (2pin) "nose" down
+* Servo (3pin) "nose" left
+* Channel 1 (2pin) "nose" up
+* Channel 2 (2pin) "nose" up
+* Channel 3 (2pin) "nose" up
+* Channel 4 (2pin) "nose" up
+* Channel 5 (2pin) "nose" up
+* Channel 6 (2pin) "nose" up
+* Channel 7 (2pin) "nose" up
+* Channel 8 (2pin) "nose" up
 
-Die stehenden Widerstände
-* R4 - 22kOhm (rot-rot-schwarz-rot-braun)
-* R2 - 10kOhm (braun-schwarz-schwarz-rot-braun)
-* R1 - 100kOhm (braun-schwarz-schwarz-orange-braun)
-* R3 - 33kOhm (orange-orange-schwarz-rot-braun)
-* R14 - 2,2kOhm (rot-rot-schwarz-braun-braun)
-* R16 - 17,4kOhm (braun-lila-gelb-rot-braun)
-* R15 - 2kOhm (rot-rot-schwarz-braun-braun)
+* Extension (4pin, cut off from 20pin connector)
 
-Die Spule
+remaining resistors
+* R4 - 22kOhm (red-red-black-red-brown)
+* R2 - 10kOhm (brown-black-black-red-brown)
+* R1 - 100kOhm (brown-black-black-orange-brown)
+* R3 - 33kOhm (orange-orange-black-red-brown)
+* R14 - 2,2kOhm (red-red-black-brown-brown)
+* R16 - 17,4kOhm (brown-violet-yellow-red-brown)
+* R15 - 2kOhm (red-red-black-brown-brown)
+
+inductivity
 * L1  - 100µH
 
 Der Elko (Polarität beachten, + ist auf der Platine gekennzeichnet, auf dem Elko meist -)
