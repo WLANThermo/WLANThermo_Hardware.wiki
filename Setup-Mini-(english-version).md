@@ -7,7 +7,7 @@ Directions are given with Up and down like described on the monitorscreen. That 
 
 # Mounting the parts
 
-My recommandation is to start mounting and soldering  the most flat parts.
+My recommendation is to start mounting and soldering  the most flat parts.
 So we start with the lying resitors:
 
 * R5 - 47kOhm (blue-violet-black-red-brown)
