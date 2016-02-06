@@ -1,12 +1,19 @@
-# Vorraussetzungen
+# Voraussetzungen
 * Platine wie unter "Aufbau mini" beschrieben bestückt und gelötet
 * ICs nicht bestückt
 * Raspberry nicht verbunden
 * Keine Sensoren angeschlossen
 * 5V Versorgung über Handyladegerät o.ä. bereit, noch nicht angeschlossen
 * Platine liegt auf nicht leitfähigem Untergrund, keine Drähte liegen drunter
+
+## Zu den Messungen
+* Es muss ein funktionsfähiges Messgerät vorhanden sein, idealerweise ein Digitalmultimeter
+* eingestellter Spannungsmessbereich bis 5V. Bei den meisten Messgeräten wird dies also der 20V Bereich sein
 * Bezugspotential für die folgenden Messungen ist immer GND, dies liegt z.B. an den Ringen um die Schraubenlöcher an. Damit wird der schwarze Anschluss des Messgerätes verbunden.
-* Spannungsmessbereich bis 5V. Bei den meisten Messgeräten also der 20V Bereich
+* Die beschriebenen Messungen werden von oben durchgeführt, mit der roten Messleitung am Mutltimeter, angeschlossen für Spannungsmessungen
+
+## Lage der Messpunkte auf der Platine
+![Lage der Messpunkte auf der mini Platine](http://madsciencelab.de/wp-content/uploads/2016/02/WLANThermo_messungen_mini.jpg)
 
 # Inbetriebnahme
 Ich weiß das es teilweise etwas müßig ist alles nochmal zu kontrollieren. Aber das ist in jedem Fall besser als später mit einem defekten Raspberry oder IC dazustehen. Diese Anleitung richtet sich vor allem an Anfänger mit wenig Erfahrung oder auch diejenigen, welche bei uns im Forum Hilfe suchen. Die Listen sind zum abhaken gedacht, dann kann man sichergehen alles kontrolliert zu haben
@@ -75,4 +82,4 @@ Ich weiß das es teilweise etwas müßig ist alles nochmal zu kontrollieren. Abe
 1. 5V an "+5V In" anschließen
 1. Erwartetes Ergebniss: Bootvorgang ist auf dem Monitor zu sehen
 
-Weiter geht es mit der Softwareinstallation nach Anleitung
+Weiter geht es danach mit der Softwareinstallation nach Anleitung
