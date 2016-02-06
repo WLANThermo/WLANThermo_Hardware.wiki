@@ -3,7 +3,7 @@ This manual serves as addon to the setup-information found on http://www.grillsp
 
 Picture of a fully equipped PCB as an example:
 ![WLANThermo mini w/parts](http://www.grillsportverein.de/forum/attachments/foto-23-01-16-13-04-45-jpg.1161456/)
-Directions are given with Up and down like described on the Monitorscreen. That meand if PCB is lying in front of you up=back and down=front.
+Directions are given with Up and down like described on the monitorscreen. That means if PCB is lying in front of you up=back and down=front.
 
 # Mounting the parts
 
