@@ -1,3 +1,6 @@
+Diese Anleitung soll nur als Ergänzung zur Gesamtanleitung unter http://www.grillsportverein.de/forum/threads/wlan-thermometer-mini.250253/ dienen und dreht sich hauptsächlich um die Bestückung der Platine.
+Ein Bild nach vollständiger Bestückung:
+![WLANThermo mini bestückt](http://www.grillsportverein.de/forum/attachments/foto-23-01-16-13-04-45-jpg.1161456/)
 # Bestückung
 Meine Empfehlung ist es zuerst die flachen Teile zu Bestücken und zu verlöten.
 Also beginnend mit den liegenden Widerständen:
@@ -89,6 +92,11 @@ Das Displaykabel wird passend gekürzt (etwas länger lassen, um den Stecker noc
 * Displaykabel
 
 Jetzt sollten noch 3 ICs und der Step-Down Wandler IC übrig geblieben sein. Diese noch nicht montieren!
+
+Das Step-Up IC LM2577-ADJ muss folgendermaßen gebogen werden, hierbei die Platine als Schablone nehmen. Die Anschlüsse auf keinen Fall direkt am Gehäuse umbiegen!
+![Abbiegen der Anschlussbeine für den LM2577](http://www.grillsportverein.de/forum/attachments/foto-25-01-16-09-58-34-jpg.1161460/)
+
 Je nach Gehäuseeinbau kann jetzt schon mal das Kabel für die 5V Versorgung passend zusammengelötet werden, es sollte aber noch nicht eingebaut werden.
 Die restlichen Kabel können bereits für den Einbau passend gekürzt und an die Stecker angelötet werden.
-Bitte die Polarität beachten! Bei den Sensoranschlüssen geht rot auf die Spitze des Steckers, von dort darf keine Verbindung zur Außenhülle des Sensors bestehen!
+Bitte die Polarität beachten! Bei den Sensoranschlüssen geht normalerweise rot auf die Spitze des Steckers, von dort darf keine Verbindung zur Außenhülle des Sensors bestehen! Dies entspricht an der Buchse folgender Belegung:
+![Belegung der Klinkensteckerbuchsen](http://www.grillsportverein.de/forum/attachments/img_4234-jpg.1161478/)
