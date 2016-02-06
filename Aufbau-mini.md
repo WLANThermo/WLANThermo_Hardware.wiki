@@ -1,6 +1,9 @@
+# Vorwort
 Diese Anleitung soll nur als Ergänzung zur Gesamtanleitung unter http://www.grillsportverein.de/forum/threads/wlan-thermometer-mini.250253/ dienen und dreht sich hauptsächlich um die Bestückung der Platine.
-Ein Bild nach vollständiger Bestückung:
+Ein Bild nach vollständiger Bestückung als Beispiel:
 ![WLANThermo mini bestückt](http://www.grillsportverein.de/forum/attachments/foto-23-01-16-13-04-45-jpg.1161456/)
+Die Richtungen sind im folgenden mit Oben und Unten wie auf dem Monitorbild angegeben, also entspricht bei der vor euch liegenden Platine oben = hinten und unten = vorne.
+
 # Bestückung
 Meine Empfehlung ist es zuerst die flachen Teile zu Bestücken und zu verlöten.
 Also beginnend mit den liegenden Widerständen:
