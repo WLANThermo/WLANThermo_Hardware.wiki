@@ -83,7 +83,7 @@ Die stehenden Widerstände
 * R3 - 33kOhm (orange-orange-schwarz-rot-braun)
 * R14 - 2,2kOhm (rot-rot-schwarz-braun-braun)
 * R16 - 17,4kOhm (braun-lila-gelb-rot-braun)
-* R15 - 2kOhm (rot-rot-schwarz-braun-braun)
+* R15 - 2kOhm (rot-schwarz-schwarz-braun-braun)
 
 Die Spule
 * L1  - 100µH
