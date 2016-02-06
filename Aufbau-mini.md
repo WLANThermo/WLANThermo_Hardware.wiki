@@ -4,42 +4,42 @@ Ein Bild nach vollständiger Bestückung:
 # Bestückung
 Meine Empfehlung ist es zuerst die flachen Teile zu Bestücken und zu verlöten.
 Also beginnend mit den liegenden Widerständen:
-* R5
-* R6
-* R7
-* R8
-* R9
-* R10
-* R11
-* R12
-* R13
+* R5 - 47kOhm (blau-lila-schwarz-rot-braun)
+* R6 - 47kOhm (blau-lila-schwarz-rot-braun)
+* R7 - 47kOhm (blau-lila-schwarz-rot-braun)
+* R8 - 47kOhm (blau-lila-schwarz-rot-braun)
+* R9 - 47kOhm (blau-lila-schwarz-rot-braun)
+* R10 - 47kOhm (blau-lila-schwarz-rot-braun)
+* R11 - 47kOhm (blau-lila-schwarz-rot-braun)
+* R12 - 47kOhm (blau-lila-schwarz-rot-braun)
+* R13 - 3,3kOhm (orange-orange-schwarz-braun-braun)
 
-Die 100nF Keramikkondensatoren
-* C17
-* C2
-* C15
+Die Keramikkondensatoren
+* C17 - 100nF (104 beschriftet)
+* C2 - 100nF (104 beschriftet)
+* C15 - 100nF (104 beschriftet)
 
 Die Widerstandsarrays
-* R17
-* R18
+* R17 - 4 x 1kOhm
+* R18 - 4 x 1kOhm
 
 Die Dioden
-* D1 (Ring nach oben, wie auf dem Bestückungsdruck!)
-* D2 (Ring nach oben, wie auf dem Bestückungsdruck!)
+* D1 (Ring nach oben, wie auf dem Bestückungsdruck!) - 1N5822
+* D2 (Ring nach oben, wie auf dem Bestückungsdruck!) - 1N5822
 
 Die IC-Sockel für die ICs, ICs noch nicht bestücken
-* MAX604CPA
-* MCP3208-CI/P
-* TLC272ACP
+* MAX604CPA - 8pol
+* MCP3208-CI/P - 16pol
+* TLC272ACP - 8pol
 
 Die Elkos (Polarität beachten, + ist auf der Platine gekennzeichnet, auf dem Elko meist -)
-* C14 
-* C16
-* C1
+* C14 - 10µF
+* C16 - 10µF
+* C1 - 4,7µF
 
 Die Tantal Elkos (Polarität beachten, + ist auf der Platine gekennzeichnet, auf dem Kondensator meist ein kleines +)
-* C11
-* C12
+* C11 - 0,1µF
+* C12 - 0,33µF
 
 Der Summer (muss von oben verlötet werden)
 * Summer
@@ -49,14 +49,14 @@ Die Transistoren
 * BD131-16 (Kühlfläche nach unten)
 
 Die Folienkondensatoren
-* C3
-* C4
-* C5
-* C6
-* C7
-* C8
-* C9
-* C10
+* C3 - 100nF
+* C4 - 100nF
+* C5 - 100nF
+* C6 - 100nF
+* C7 - 100nF
+* C8 - 100nF
+* C9 - 100nF
+* C10 - 100nF
 
 Die Steckverbinder
 * Raspberry (20x2polig)
@@ -74,18 +74,18 @@ Die Steckverbinder
 * Erweiterung (4polig, vom 20poligen Verbinder abzubrechen)
 
 Die stehenden Widerstände
-* R4
-* R2
-* R1
-* R3
-* R14
-* R16
-* R15
+* R4 - 22kOhm (rot-rot-schwarz-rot-braun)
+* R2 - 10kOhm (braun-schwarz-schwarz-rot-braun)
+* R1 - 100kOhm (braun-schwarz-schwarz-orange-braun)
+* R3 - 33kOhm (orange-orange-schwarz-rot-braun)
+* R14 - 2,2kOhm (rot-rot-schwarz-braun-braun)
+* R16 - 17,4kOhm (braun-lila-gelb-rot-braun)
+* R15 - 2kOhm (rot-rot-schwarz-braun-braun)
 
 Die Spule
-* L1
+* L1  - 100µH
 
-Der Elko
+Der Elko (Polarität beachten, + ist auf der Platine gekennzeichnet, auf dem Elko meist -)
 * C13 - 680µF/16V
 
 Das Displaykabel wird passend gekürzt (etwas länger lassen, um den Stecker noch gesteckt zu bekommen). Die Beschriftung passt 1:1 zum Display, RX/TX muss nicht vertauscht werden.
