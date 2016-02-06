@@ -37,7 +37,7 @@ IC-sockets, don't mount ICs yet
 * MCP3208-CI/P - DIL16
 * TLC272ACP - DIL8
 
-Electrolytic capacitors (check polarity, + is indicated on the PCB, often on the capacitor aswell or -)
+Electrolytic capacitors (check polarity, + is indicated on the PCB, often on the capacitor -)
 * C14 - 10µF
 * C16 - 10µF
 * C1 - 4,7µF
@@ -86,23 +86,25 @@ remaining resistors
 * R3 - 33kOhm (orange-orange-black-red-brown)
 * R14 - 2,2kOhm (red-red-black-brown-brown)
 * R16 - 17,4kOhm (brown-violet-yellow-red-brown)
-* R15 - 2kOhm (red-red-black-brown-brown)
+* R15 - 2kOhm (red-black-black-brown-brown)
 
-inductivity
+Inductivity
 * L1  - 100µH
 
-Der Elko (Polarität beachten, + ist auf der Platine gekennzeichnet, auf dem Elko meist -)
+Electrolytic capacitor (check polarity, + is indicated on the PCB, often on the capacitor -)
 * C13 - 680µF/16V
 
-Das Displaykabel wird passend gekürzt (etwas länger lassen, um den Stecker noch gesteckt zu bekommen). Die Beschriftung passt 1:1 zum Display, RX/TX muss nicht vertauscht werden.
-* Displaykabel
+Shorten the displaycable (a bit longer to still be able to connect to the pins). PCB-marking fits 1:1 to the display. Don't cross TX and RX! 
 
-Jetzt sollten noch 3 ICs und der Step-Down Wandler IC übrig geblieben sein. Diese noch nicht montieren!
+* displaycable
 
-Das Step-Up IC LM2577-ADJ muss folgendermaßen gebogen werden, hierbei die Platine als Schablone nehmen. Die Anschlüsse auf keinen Fall direkt am Gehäuse umbiegen!
-![Abbiegen der Anschlussbeine für den LM2577](http://www.grillsportverein.de/forum/attachments/foto-25-01-16-09-58-34-jpg.1161460/)
+Only parts remaining should be 3 IC an the step-down-converter-IC. Don't mount yet!
 
-Je nach Gehäuseeinbau kann jetzt schon mal das Kabel für die 5V Versorgung passend zusammengelötet werden, es sollte aber noch nicht eingebaut werden.
-Die restlichen Kabel können bereits für den Einbau passend gekürzt und an die Stecker angelötet werden.
-Bitte die Polarität beachten! Bei den Sensoranschlüssen geht normalerweise rot auf die Spitze des Steckers, von dort darf keine Verbindung zur Außenhülle des Sensors bestehen! Dies entspricht an der Buchse folgender Belegung:
-![Belegung der Klinkensteckerbuchsen](http://www.grillsportverein.de/forum/attachments/img_4234-jpg.1161478/)
+The step-up-circuit has to be bend. Use the PCB as a template/spacer. Never bend directly at the IC-case. There must be a 1.6mm distance between case and bendboint! PCB is exactly 1.6mm thick!
+![bending connectors of LM2577](http://www.grillsportverein.de/forum/attachments/foto-25-01-16-09-58-34-jpg.1161460/)
+
+Depending on the case used, you can make a matching 5V power-cable. It should not be mounted yet.
+The remaining cables should be shortened according needs and soldered to the connectors.
+Check for polarity!! With sensor-connectors usually red is connected to the point of the connector. There must be no connection between this point and the metal shielding of the sensorcable!!
+This is the pinout of the socket accordingly:
+![pinout socket](http://www.grillsportverein.de/forum/attachments/img_4234-jpg.1161478/)
