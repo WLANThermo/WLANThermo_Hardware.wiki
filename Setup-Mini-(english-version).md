@@ -30,8 +30,8 @@ Resistorarrays
 * R18 - 4 x 1kOhm
 
 Diodes
-* D1 (The Ring upwards as indicated on the PCB-print!) - 1N5822
-* D2 (The Ring upwards as indicated on the PCB-print!) - 1N5822
+* D1 (The ring upwards as indicated on the PCB-print!) - 1N5822
+* D2 (The ring upwards as indicated on the PCB-print!) - 1N5822
 
 IC-sockets, don't mount ICs yet
 * MAX604CPA - DIL8
@@ -80,7 +80,7 @@ Connectors
 
 * Extension (4pin, cut off from 20pin connector)
 
-remaining resistors
+Remaining resistors
 * R4 - 22kOhm (red-red-black-red-brown)
 * R2 - 10kOhm (brown-black-black-red-brown)
 * R1 - 100kOhm (brown-black-black-orange-brown)
