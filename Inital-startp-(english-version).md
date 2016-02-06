@@ -16,10 +16,10 @@
 ![measuringpoints mini PCB](http://madsciencelab.de/wp-content/uploads/2016/02/WLANThermo_messungen_mini.jpg)
 
 # Startup
-I know it's boring to check everything again but its better than ending up with a fried Raspberry (might taste nice but...) or a non working PCB. Especially when you are not trained in soldering PCBs. This desription is adressing electronics-rookies with litlle or no experience and to those seeking help in the forum. If you go thru the checklists and check every item, you can be sure that you have checked everything that's relevant.
+I know it's boring to check everything again but its better than ending up with a fried Raspberry (might taste nice but...) or a non working PCB. Especially when you are not trained in soldering PCBs. This description is adressing electronics-rookies with litlle or no experience and those seeking help in the forum. If you go thru the checklists and check every item, you can be sure that you have checked everything that's relevant.
 
 ## Optical inspections of the soldering
-* Check every solderingspot on the lower side of the PCB for good soldering. Use maginfying glass and/or at least ensure good lighting-conditions!
+* Check every solderingspot on the lower side of the PCB for good soldering. Use magnifying glass and/or at least ensure good lighting-conditions!
 * If in doubt, resolder!
 * remove short circuits (solder-beads)
 * remove soldering residues with alcohol.
