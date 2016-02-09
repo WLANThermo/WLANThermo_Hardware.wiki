@@ -10,7 +10,7 @@ Directions are given with up and down like described on the monitorscreen. That 
 My recommendation is to start mounting and soldering  the most flat parts.
 So we start with the lying resitors:
 
-* R5 - 47kOhm (blue-violet-black-red-brown)
+* R5 - 3,3kOhm (orange-orange-black-brown-brown)
 * R6 - 47kOhm (blue-violet-black-red-brown)
 * R7 - 47kOhm (blue-violet-black-red-brown)
 * R8 - 47kOhm (blue-violet-black-red-brown)
@@ -18,7 +18,7 @@ So we start with the lying resitors:
 * R10 - 47kOhm (blue-violet-black-red-brown)
 * R11 - 47kOhm (blue-violet-black-red-brown)
 * R12 - 47kOhm (blue-violet-black-red-brown)
-
+* R13 - 47kOhm (blue-violet-black-red-brown)
 
 Ceramic capacitors
 * C17 - 100nF (104)
@@ -29,14 +29,15 @@ Resistorarrays
 * R17 - 4 x 1kOhm
 * R18 - 4 x 1kOhm
 
-Diodes
-* D1 (The ring upwards as indicated on the PCB-print!) - 1N5822
-* D2 (The ring upwards as indicated on the PCB-print!) - 1N5822
-
 IC-sockets, don't mount ICs yet
 * MAX604CPA - DIL8
 * MCP3208-CI/P - DIL16
 * TLC272ACP - DIL8
+
+Diodes
+* D1 (The ring upwards as indicated on the PCB-print!) - 1N5822
+* D2 (The ring upwards as indicated on the PCB-print!) - 1N5822
+
 
 Electrolytic capacitors (check polarity, + is indicated on the PCB, often on the capacitor -)
 * C14 - 10µF
