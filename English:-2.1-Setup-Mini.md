@@ -3,7 +3,7 @@ This manual serves as addon to the setup-information found on http://www.grillsp
 
 Picture of a fully equipped PCB as an example:
 ![WLANThermo mini w/parts](http://www.grillsportverein.de/forum/attachments/foto-23-01-16-13-04-45-jpg.1161456/)
-Directions are given with Up and down like described on the monitorscreen. That means if PCB is lying in front of you up=back and down=front.
+Directions are given with up and down like described on the monitorscreen. That means if PCB is lying in front of you up=back and down=front.
 
 # Mounting the parts
 
@@ -95,9 +95,9 @@ Inductivity
 Electrolytic capacitor (check polarity, + is indicated on the PCB, often on the capacitor -)
 * C13 - 680µF/16V
 
-Shorten the displaycable (a bit longer to still be able to connect to the pins). PCB-marking fits 1:1 to the display. Don't cross TX and RX! 
+Shorten the displaycable (a bit longer to still be able to connect to the pins). Marking on Board fits to the Raspberry Pi. Cross TX and RX between Board and Display! 
 
-* displaycable
+* Display cable
 
 Only parts remaining should be 3 IC an the step-down-converter-IC. Don't mount yet!
 
