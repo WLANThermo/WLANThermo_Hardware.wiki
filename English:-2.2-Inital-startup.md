@@ -38,26 +38,26 @@ I know it's boring to check everything again but its better than ending up with 
 1. Tantalcapacitor C11: + marking down
 1. Transistor BC337-25: flat side left
 1. Transistor BD131-16: cooling surface down
-1. Beeper: cutoff corner up left
+1. Beeper: cutoff corner up right
 
 ## DC Power
 1. connect 5V to "+5V In" 
-1. Check point A - expected result: 4,8 - 5,5V
+1. Check **point A** - expected result: 4.8 - 5.5V
 1. disconnect 5V 
 
 ## Referencevoltage Analog
 1. put in IC "MAX604CPA" notch up
 1. connect 5V to "+5V In"
-1. Check point A - expected result: 4,8 - 5,5V
-1. Check point B - expected result: 3,15 - 3,45V
-1. Check point C1 - expected result: 3,15 - 3,45V
-1. Check point C2 - expected result: 3,15 - 3,45V
-1. Check point C3 - expected result: 3,15 - 3,45V
-1. Check point C4 - expected result: 3,15 - 3,45V
-1. Check point C5 - expected result: 3,15 - 3,45V
-1. Check point C6 - expected result: 3,15 - 3,45V
-1. Check point C7 - expected result: 3,15 - 3,45V
-1. Check point C8 - expected result: 3,15 - 3,45V
+1. Check **point A** - expected result: 4.8 - 5.5V
+1. Check **point B** - expected result: 3.15 - 3.45V
+1. Check **point C1** - expected result: 3.15 - 3.45V (more exactly like **point B**)
+1. Check **point C2** - expected result: 3.15 - 3.45V (more exactly like **point B**)
+1. Check **point C3** - expected result: 3.15 - 3.45V (more exactly like **point B**)
+1. Check **point C4** - expected result: 3.15 - 3.45V (more exactly like **point B**)
+1. Check **point C5** - expected result: 3.15 - 3.45V (more exactly like **point B**)
+1. Check **point C6** - expected result: 3.15 - 3.45V (more exactly like **point B**)
+1. Check **point C7** - expected result: 3.15 - 3.45V (more exactly like **point B**)
+1. Check **point C8** - expected result: 3.15 - 3.45V (more exactly like **point B**)
 1. disconnect 5V 
 
 ## Outputvoltage Step-Up
@@ -65,14 +65,14 @@ I know it's boring to check everything again but its better than ending up with 
 1. check solderpoints
 1. check distance of the pins on the upper side of PCB - no short circuits!
 1. connect 5V to "+5V In"
-1. Check point A - expected result: 4,8 - 5,5V
-1. Check point D - expected result: 11,5V - 12,5V
+1. Check **point A** - expected result: 4.8 - 5.5V
+1. Check **point D** - expected result: 11.5V - 12.5V
 1. disconnect 5V
 1. Mount IC TLC272ACP 
 1. connect 5V to "+5V In"
-1. Check point A - expected result: 4,8 - 5,5V
-1. Check point D - expected result: 11,5V - 12,5V
-1. Check point E - expected result: 0V 
+1. Check **point A** - expected result: 4.8 - 5.5V
+1. Check **point D** - expected result: 11.5V - 12.5V
+1. Check **point E** - expected result: <0.2V 
 1. disconnect 5V
 
 ## mount remaining parts
