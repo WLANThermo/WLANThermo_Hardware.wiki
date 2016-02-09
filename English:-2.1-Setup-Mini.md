@@ -18,7 +18,7 @@ So we start with the lying resitors:
 * R10 - 47kOhm (blue-violet-black-red-brown)
 * R11 - 47kOhm (blue-violet-black-red-brown)
 * R12 - 47kOhm (blue-violet-black-red-brown)
-* R13 - 3,3kOhm (orange-orange-black-brown-brown)
+
 
 Ceramic capacitors
 * C17 - 100nF (104)
