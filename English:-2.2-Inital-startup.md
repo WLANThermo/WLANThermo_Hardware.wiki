@@ -72,7 +72,6 @@ I know it's boring to check everything again but its better than ending up with 
 1. connect 5V to "+5V In"
 1. Check **point A** - expected result: 4.8 - 5.5V
 1. Check **point D** - expected result: 11.5V - 12.5V
-1. Check **point E** - expected result: <0.2V 
 1. disconnect 5V
 
 ## mount remaining parts
